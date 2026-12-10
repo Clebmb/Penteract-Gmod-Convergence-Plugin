@@ -69,9 +69,11 @@ The reader works on measured files, not on guesses. The following are known limi
 
 - Displacement meshes are not tessellated.
 - The `sprp` static prop list is counted but not imported.
-- A real GMod map that is about 30,000 Source units wide does not bake into a 256³ Penteract world: the geometry
-  collapses to fewer cells than a voxel, and the dialog leaves **Apply** disabled rather than writing an empty world.
-  Smaller maps, including the CTF test map, bake normally.
+- Large GMod maps do not bake into a 256³ world yet. `gm_construct.bsp` is about 31,000 Source units wide, so one
+  cell at 256³ is about 121 units and the current fill has to test each cell against all 2,203 brushes. Two
+  replacement fills were written and measured: a brush-driven pass did not finish in 120 s, and a surface plus flood
+  fill did not finish in 180 s. Both were reverted. The dialog stays honest and writes nothing; smaller maps,
+  including the CTF test map, bake in about half a second.
 - Addon libraries and `.gma`/`.vpk` import are in progress.
 
 ## Development
