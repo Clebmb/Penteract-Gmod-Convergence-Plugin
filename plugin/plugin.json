@@ -1,0 +1,23 @@
+{
+  "format": "penteract-plugin",
+  "manifestVersion": 1,
+  "id": "gmod.convergence",
+  "name": "GMod Convergence",
+  "version": "0.1.0",
+  "summary": "Import Garry's Mod maps, materials and addons into Penteract.",
+  "description": "Import Garry's Mod and Source maps, materials and entities into Penteract.",
+  "author": {
+    "name": "Penteract GMod Convergence"
+  },
+  "license": "MIT",
+  "icon": "icons/icon.png",
+  "tags": [
+    "world"
+  ],
+  "requires": {
+    "api": 2
+  },
+  "contributes": {
+    "importers": "importers/"
+  }
+}
