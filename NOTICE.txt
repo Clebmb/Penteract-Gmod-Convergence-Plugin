@@ -1,0 +1,11 @@
+Penteract GMod Convergence — notice
+
+This plugin reads Garry's Mod and Source content that the user already has on this computer.
+
+Importing does not grant a licence to redistribute Valve or Garry's Mod assets: the files stay on this computer and nothing is uploaded.
+
+No Valve, Garry's Mod, Half-Life 2, Episode Two or Counter-Strike: Source file is included in this package, and none is
+downloaded. The package holds a manifest, an icon, map-import presets and the plugin API types only (plugin/plugin.json).
+
+The plugin's own source and text are part of the Penteract project. Read this notice with the README's Licence section
+before you share a world that uses imported content.
